@@ -1,4 +1,4 @@
-# Scam Shield 2
+# Scam Shield 
 
 A colorful, modern web application to help users detect, understand, and prevent scams. Features registration/login, scam detection using ML, scam awareness, statistics, and more.
 
