@@ -1,0 +1,4002 @@
+[
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Please send me the report by Friday.",
+        "label": "safe"
+    },
+    {
+        "text": "Instagram: Verify your account or it will be deleted. Send password.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "I need to buy groceries.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "I enjoyed the movie last night.",
+        "label": "safe"
+    },
+    {
+        "text": "HR Department: Final warning. Update your credentials today or face deactivation.",
+        "label": "scam"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "Amazon: You've won a gift card. Provide UPI ID to receive.",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Facebook Admin: Help me recover my account. Send your login details.",
+        "label": "scam"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Thank you for your help.",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Hello, how are you today?",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "The weather is nice outside.",
+        "label": "safe"
+    },
+    {
+        "text": "Your account has been suspended. Click here to reactivate: bit.ly/urgent",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "The meeting is scheduled for 3 PM.",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "Microsoft: Your Windows license is expired. Click to renew: googl3.com/renew",
+        "label": "scam"
+    },
+    {
+        "text": "Bank alert: Your account is blocked. Send OTP immediately to verify.",
+        "label": "scam"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "Let's meet for coffee tomorrow.",
+        "label": "safe"
+    },
+    {
+        "text": "PayPal: Your account is compromised. Reset password now: http://192.168.1.1/paypal",
+        "label": "scam"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Congratulations! You've won an iPhone. Claim your reward now: tinyurl.com/freegift",
+        "label": "scam"
+    },
+    {
+        "text": "What's your favorite book?",
+        "label": "safe"
+    },
+    {
+        "text": "Have a great day!",
+        "label": "safe"
+    },
+    {
+        "text": "Government support: Send your Aadhaar and PAN for verification. Urgent!",
+        "label": "scam"
+    }
+]
